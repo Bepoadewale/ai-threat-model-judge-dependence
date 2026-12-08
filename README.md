@@ -1,0 +1,31 @@
+# How much of an LLM threat-model score is the judge?
+
+A study of evaluator dependence in automated scoring of language-model threat models, using one fictional multi-tenant AI inference service on Amazon EKS.
+
+**Paper:** `paper/paper_v5.pdf` (Markdown source: `paper/paper_v5.md`).
+
+## Main findings
+- The same generated threat models score differently under the two judges. Judge agreement ranged from Jaccard 0.37 to 0.72.
+- An independent auditor rejected 41% of the matches one judge recorded. The model ranking held under both judges; the score levels did not.
+- Against one reviewer's labels on a weighted sample of 97 findings, the audit removed most false matches (5% and 3% of reviewer-rejected findings remained matched) but left about 60% of reviewer-matched findings uncounted, against about 35% before the audit.
+- Asking models to quote architecture evidence did not change recall detectably.
+
+## Contents
+- `paper/`: the paper, PDF and Markdown, with figures.
+- `analysis/human_agreement.py`: compares human labels with each judge, raw and audited. It reads two private files, the completed review sheet and the sampling key, which are not published. The script documents its inputs and outputs.
+- `analysis/human_agreement_summary.csv`: the script's output.
+- `reference_findings/`: reference set v0 (used for the scored results) and v1 (the reviewer's edited version, with recorded decisions and reasons). v1 has not been scored.
+- `architectures/scenario_A.md`: the fictional architecture description the models received.
+- `results/`: aggregated summaries and intervals.
+
+## Not published
+Raw model responses, raw judge and auditor responses, per-finding audit records, the sampling key, and the reviewer's notes on individual findings. These are held privately.
+
+## Limits
+- One architecture; four or five repetitions per cell.
+- Human labels come from one reviewer, who is also the study's author. There is no second coder, so inter-rater agreement is not reported.
+- The scored results use reference v0. The reviewer's edits (v1) have not been scored.
+- The protocol was amended after some scores were computed, so the study is exploratory.
+
+## Licence
+No licence has been chosen yet. All rights are reserved until one is added.

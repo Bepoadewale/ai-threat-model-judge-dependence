@@ -1,0 +1,6 @@
+comparison,n_scored,agreement_unweighted,agreement_weighted,false_match_rate_unweighted,false_match_rate_weighted,missed_match_rate_unweighted,missed_match_rate_weighted
+"judge1 (Qwen3-Next), raw",97,0.732,0.707,0.208,0.234,0.341,0.369
+"judge1 (Qwen3-Next), audited",97,0.732,0.707,0.057,0.051,0.523,0.601
+"judge2 (Pixtral Large), raw",97,0.814,0.809,0.075,0.074,0.318,0.34
+"judge2 (Pixtral Large), audited",97,0.742,0.72,0.038,0.028,0.523,0.601
+"both judges audited match, vs human",97,0.722,0.694,0.038,0.028,0.568,0.659

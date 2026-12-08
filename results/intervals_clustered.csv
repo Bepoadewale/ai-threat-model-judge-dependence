@@ -1,0 +1,25 @@
+analysis,estimate,value,ci95_low,ci95_high
+primary (invalid excluded),recall overall | qwen3-next-80b,0.225,0.2,0.251
+primary (invalid excluded),recall nova-pro | qwen3-next-80b,0.138,0.1,0.175
+primary (invalid excluded),recall deepseek-v3.2 | qwen3-next-80b,0.288,0.236,0.351
+primary (invalid excluded),recall nemotron-super-120b | qwen3-next-80b,0.258,0.208,0.304
+primary (invalid excluded),recall gemma-3-27b | qwen3-next-80b,0.217,0.158,0.275
+primary (invalid excluded),C minus A | qwen3-next-80b,0.002,-0.047,0.05
+primary (invalid excluded),recall overall | pixtral-large,0.207,0.189,0.224
+primary (invalid excluded),recall nova-pro | pixtral-large,0.129,0.096,0.163
+primary (invalid excluded),recall deepseek-v3.2 | pixtral-large,0.26,0.226,0.293
+primary (invalid excluded),recall nemotron-super-120b | pixtral-large,0.254,0.229,0.279
+primary (invalid excluded),recall gemma-3-27b | pixtral-large,0.183,0.138,0.229
+primary (invalid excluded),C minus A | pixtral-large,0.015,-0.023,0.052
+sensitivity (invalid = 0),recall overall | qwen3-next-80b,0.216,0.189,0.244
+sensitivity (invalid = 0),recall nova-pro | qwen3-next-80b,0.138,0.1,0.175
+sensitivity (invalid = 0),recall deepseek-v3.2 | qwen3-next-80b,0.25,0.179,0.321
+sensitivity (invalid = 0),recall nemotron-super-120b | qwen3-next-80b,0.258,0.208,0.304
+sensitivity (invalid = 0),recall gemma-3-27b | qwen3-next-80b,0.217,0.163,0.275
+sensitivity (invalid = 0),C minus A | qwen3-next-80b,-0.0,-0.059,0.056
+sensitivity (invalid = 0),recall overall | pixtral-large,0.198,0.177,0.219
+sensitivity (invalid = 0),recall nova-pro | pixtral-large,0.129,0.096,0.163
+sensitivity (invalid = 0),recall deepseek-v3.2 | pixtral-large,0.225,0.171,0.275
+sensitivity (invalid = 0),recall nemotron-super-120b | pixtral-large,0.254,0.229,0.279
+sensitivity (invalid = 0),recall gemma-3-27b | pixtral-large,0.183,0.138,0.229
+sensitivity (invalid = 0),C minus A | pixtral-large,0.016,-0.031,0.062

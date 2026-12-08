@@ -1,0 +1,13 @@
+comparison,group,n_trials,mean,ci95_low,ci95_high
+recall by model,nova-pro | judge qwen3-next-80b,15,0.138,0.1,0.175
+recall by model,nova-pro | judge pixtral-large,15,0.129,0.096,0.163
+recall by model,deepseek-v3.2 | judge qwen3-next-80b,13,0.288,0.236,0.351
+recall by model,deepseek-v3.2 | judge pixtral-large,13,0.26,0.226,0.293
+recall by model,nemotron-super-120b | judge qwen3-next-80b,15,0.258,0.208,0.304
+recall by model,nemotron-super-120b | judge pixtral-large,15,0.254,0.229,0.279
+recall by model,gemma-3-27b | judge qwen3-next-80b,15,0.217,0.158,0.275
+recall by model,gemma-3-27b | judge pixtral-large,15,0.183,0.138,0.229
+recall by method,A_baseline,38,0.222,0.197,0.248
+recall by method,B_stride,40,0.191,0.152,0.23
+recall by method,C_generate,38,0.23,0.202,0.257
+difference C minus A,pooled models and judges,76,0.008,-0.028,0.046
