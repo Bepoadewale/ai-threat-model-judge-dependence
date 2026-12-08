@@ -29,4 +29,7 @@ Raw model responses, raw judge and auditor responses, per-finding audit records,
 - The protocol was amended after some scores were computed, so the study is exploratory.
 
 ## Licence
-No licence has been chosen yet. All rights are reserved until one is added.
+- Paper, data, reference sets, results and other documents: Creative Commons Attribution 4.0 International (`LICENSE`).
+- The analysis scripts (`analysis/*.py`): MIT (`LICENSE-MIT.txt`).
+
+Copyright 2026 Adewale Emmanuel Ayeni-Bepo.
