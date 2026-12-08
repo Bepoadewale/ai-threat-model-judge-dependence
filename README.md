@@ -6,8 +6,8 @@ A study of evaluator dependence in automated scoring of language-model threat mo
 
 ## Main findings
 - The same generated threat models score differently under the two judges: Qwen3-Next 80B-A3B and Mistral Pixtral Large. Judge agreement ranged from Jaccard 0.37 to 0.72.
-- The auditor, Claude Sonnet 4.6, rejected 41% of the matches the judges recorded. The four generation models were ranked in the same order under both judges, but the scores differed between the judges.
-- Against one reviewer's labels on a weighted sample of 97 findings, the audit (Claude Sonnet 4.6) removed most false matches (5% and 3% of reviewer-rejected findings remained matched) but left about 60% of reviewer-matched findings uncounted, against 34% to 37% before the audit.
+- The auditor, Claude Sonnet 4.6, rejected 41% of the matches the judges recorded. The four generation models (Amazon Nova Pro, DeepSeek V3.2, NVIDIA Nemotron Super 120B and Google Gemma 3 27B) were ranked in the same order under both judges, but the scores differed between the judges.
+- Against one reviewer's labels on a weighted sample of 97 findings (3 of 100 sampled findings were labelled uncertain and excluded), the audit (Claude Sonnet 4.6) removed most false matches (5% and 3% of reviewer-rejected findings remained matched) but left about 60% of reviewer-matched findings uncounted, against 34% to 37% before the audit.
 - Asking models to quote architecture evidence did not change recall detectably.
 
 ## Contents
