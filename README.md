@@ -7,7 +7,7 @@ A study of evaluator dependence in automated scoring of language-model threat mo
 ## Main findings
 - The same generated threat models score differently under the two judges. Judge agreement ranged from Jaccard 0.37 to 0.72.
 - An independent auditor rejected 41% of the matches one judge recorded. The model ranking held under both judges; the score levels did not.
-- Against one reviewer's labels on a weighted sample of 97 findings, the audit removed most false matches (5% and 3% of reviewer-rejected findings remained matched) but left about 60% of reviewer-matched findings uncounted, against about 35% before the audit.
+- Against one reviewer's labels on a weighted sample of 97 findings, the audit removed most false matches (5% and 3% of reviewer-rejected findings remained matched) but left about 60% of reviewer-matched findings uncounted, against 34% to 37% before the audit.
 - Asking models to quote architecture evidence did not change recall detectably.
 
 ## Contents
