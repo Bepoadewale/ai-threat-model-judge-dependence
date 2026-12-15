@@ -33,3 +33,7 @@ Raw model responses, raw judge and auditor responses, per-finding audit records,
 - The analysis scripts (`analysis/*.py`): MIT (`LICENSE-MIT.txt`).
 
 Copyright 2026 Adewale Emmanuel Ayeni-Bepo.
+
+## Future work
+
+See the [proposed future work](FUTURE_WORK.md) for staged follow-up and evidence boundaries.
